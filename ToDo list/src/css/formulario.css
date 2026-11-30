@@ -1,0 +1,134 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+body{
+  background-color: lightgray;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page{
+  width: 100%;
+}
+.conteudo{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.form{
+  margin: 1rem;
+  display: grid;
+  place-items: center;
+}
+.p__nome{
+  color: black;
+}
+.form__nome{
+  width: 20rem;
+  margin-bottom: 0.5em;
+}
+
+.p__descricao{
+  color: black;
+}
+.form__descricao{
+  margin-bottom: 0.5em;
+  height: 4.5rem;
+  width: 20rem;
+}
+
+.form__button{
+  width: 5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.titulo{
+  text-align: center;
+  margin: 0.5rem;
+}
+.btn__filtro{
+    margin-left: 0.5rem;
+}
+
+.lista{
+    display: grid;
+    justify-content: center;
+    margin: 0 auto;
+    
+    width: 25rem;
+    border: 4px solid gray;
+    border-radius: 4px;
+    background-color: lightgray;
+}
+
+.item{
+    display: grid;
+    justify-content: left;
+
+    width: 20rem;
+    height: 5rem;
+    margin: 0.5rem;
+
+    border: 4px double gray;
+    border-radius: 4px;
+}
+.item__nome{
+    border-bottom: 2px solid gray;
+}
+.item__descricao{
+    background-color: rgb(241, 167, 29);
+}
+
+.btns{
+    display: flex;
+    justify-content: space-between;
+    width: 20rem;
+
+    background-color: rgb(241, 167, 29);
+}
+.btn__status{
+    border-radius: 2px;
+    border-color: gray;
+}
+.pendente{
+    background-color: lightyellow;
+}
+.concluida{
+    background-color: lightgreen;
+}
+.btn__excluir{
+    width: 2em;
+    background-color: red;
+    border-radius: 2px;
+    border-color: gray;
+}
+/*Breakpoints*/
+body{
+    font-size: 14px;
+}
+
+@media (min-width: 768px){
+    body{
+      font-size: 16px;
+    }
+    .conteudo{
+      flex-direction: row;
+      justify-content: center;
+      align-items: flex-start;
+    }
+    .formulario, .tarefas{
+      width: auto;
+    }
+}
+
+@media (min-width:1024px){
+    body{
+      font-size: 18px;
+    }
+    .conteudo{
+      gap: 4rem;
+    }
+}
